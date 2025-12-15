@@ -1,0 +1,6 @@
+[2025-12-15 18:09:17,356] INFO - Car Price Prediction pipeline started
+[2025-12-15 18:09:17,356] INFO - Starting preprocessing
+[2025-12-15 18:09:17,401] INFO - Preprocessing completed
+[2025-12-15 18:09:17,412] INFO - Model trained and saved
+[2025-12-15 18:09:17,414] INFO - R2 Score: 0.8813287519729652, MAE: 1.0692732538159162
+[2025-12-15 18:09:17,414] INFO - Pipeline completed with R2 score: 0.8813287519729652
